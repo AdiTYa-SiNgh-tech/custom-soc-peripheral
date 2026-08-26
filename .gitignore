@@ -1,0 +1,25 @@
+# Object files
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+
+# Build output
+userspace/test_app
+userspace/libcustom_soc.so
+userspace/libcustom_soc.a
+kernel/*.ko
+kernel/*.mod
+kernel/*.mod.c
+kernel/*.cmd
+kernel/.tmp_versions/
+kernel/modules.order
+kernel/Module.symvers
+
+# System files
+.DS_Store
+Thumbs.db
